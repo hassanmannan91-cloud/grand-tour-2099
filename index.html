@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GRAND TOUR 2099 — Retro 3D Arcade Racing for Mac &amp; Windows</title>
+  <meta name="description" content="Code-drawn retro 3D arcade racing across 40+ wild worlds. 512-color visuals, unlockable rides, cyber power-ups, and Local 2-Player Wi-Fi — all under 100 MB. Free notarized Mac &amp; Windows demo." />
+
+  <!-- Open Graph / Social Cards -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="GRAND TOUR 2099 — Retro 3D Arcade Racing" />
+  <meta property="og:description" content="40+ wild worlds. Code-drawn retro 3D engine under 100 MB. Free Apple-notarized Mac &amp; Windows demo — available on itch.io." />
+  <meta property="og:image" content="assets/og-card.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="GRAND TOUR 2099 — Retro 3D Arcade Racing" />
+  <meta name="twitter:description" content="40+ worlds, unlockable rides, cyber power-ups, and Local 2-Player Wi-Fi — all code-drawn under 100 MB." />
+  <meta name="twitter:image" content="assets/og-card.jpg" />
+
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,400;0,600;0,700;1,700&family=Orbitron:wght@700;800;900&family=Russo+One&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle ambient scanline overlay (pointer-events none) -->
+  <div class="ambient-grid" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="nav-brand" aria-label="Grand Tour 2099 Home">
+        <img src="assets/app-icon.png" alt="GT99 App Icon" class="nav-icon" />
+        <span class="nav-wordmark">GRAND TOUR <em>2099</em></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#trailer">Trailer</a>
+        <a href="#features">Features</a>
+        <a href="#screenshots">Gameplay</a>
+        <a href="#download">Download</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#download" class="btn btn-cyan btn-sm">Free Demo</a>
+        <a href="https://hashbrownstudiosonline.itch.io/grand-tour-2099" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" data-link="itchStore">Get on itch.io</a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-media" aria-hidden="true">
+        <img src="assets/hero-neon.jpg" alt="" class="hero-bg-img" />
+        <div class="hero-scrim"></div>
+        <div class="hero-bottom-fade"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <div class="launch-pill">
+            <span class="pulse-dot"></span>
+            <span id="launchBadgeText">AVAILABLE ON ITCH.IO &bull; MAC &amp; WINDOWS &bull; UNDER 100 MB</span>
+          </div>
+
+          <div class="hero-logo-lockup">
+            <img src="assets/game-logo.png" alt="GRAND TOUR 2099" class="hero-pixel-logo" />
+          </div>
+
+          <h1 class="sr-only">GRAND TOUR 2099 — Retro 3D Arcade Racing</h1>
+
+          <p class="hero-lead">
+            High-speed <strong>retro 3D arcade racing</strong> across <strong>40+ wild worlds</strong>.
+            Every road, skyline, car, and texture is <strong>code-drawn</strong> into a razor-fast
+            <strong>under-100&nbsp;MB</strong> engine with a bold 512-color palette.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="https://hashbrownstudiosonline.itch.io/grand-tour-2099" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg" data-link="itchStore">
+              <svg viewBox="0 0 24 24" class="btn-svg" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M6 7h12l1 12H5L6 7zM9 7a3 3 0 016 0" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span>Get It on itch.io</span>
+            </a>
+            <button type="button" class="btn btn-cyan btn-lg" id="heroWatchTrailer">
+              <svg viewBox="0 0 24 24" class="btn-svg" fill="currentColor">
+                <path d="M8 5.14v14l11-7-11-7z" />
+              </svg>
+              <span>Watch Trailer</span>
+            </button>
+            <a href="#download" class="btn btn-glass btn-lg">
+              <svg viewBox="0 0 24 24" class="btn-svg" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 19h16" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span>Free Demo</span>
+            </a>
+          </div>
+
+          <div class="hero-trust">
+            <span class="trust-item trust-green">
+              <span class="trust-check">&#10003;</span> Apple Notarized (Zero Mac Warnings)
+            </span>
+            <span class="trust-sep">&bull;</span>
+            <span class="trust-item">Under 100 MB</span>
+            <span class="trust-sep">&bull;</span>
+            <span class="trust-item">Mac &amp; Windows Demo</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Neon Spec Ticker -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <span>40+ WILD WORLDS</span><span class="tk-dot">&#9670;</span>
+        <span>CODE-DRAWN RETRO 3D</span><span class="tk-dot">&#9670;</span>
+        <span>UNDER 100 MB</span><span class="tk-dot">&#9670;</span>
+        <span>NITRO &bull; SHIELD &bull; EMP &bull; MINES</span><span class="tk-dot">&#9670;</span>
+        <span>UNLOCKABLE GARAGE &amp; PAINT</span><span class="tk-dot">&#9670;</span>
+        <span>LOCAL 2-PLAYER WI-FI</span><span class="tk-dot">&#9670;</span>
+        <span>APPLE NOTARIZED FOR MAC</span><span class="tk-dot">&#9670;</span>
+        <span>512-COLOR PALETTE</span><span class="tk-dot">&#9670;</span>
+        <!-- Duplicate for seamless loop -->
+        <span>40+ WILD WORLDS</span><span class="tk-dot">&#9670;</span>
+        <span>CODE-DRAWN RETRO 3D</span><span class="tk-dot">&#9670;</span>
+        <span>UNDER 100 MB</span><span class="tk-dot">&#9670;</span>
+        <span>NITRO &bull; SHIELD &bull; EMP &bull; MINES</span><span class="tk-dot">&#9670;</span>
+        <span>UNLOCKABLE GARAGE &amp; PAINT</span><span class="tk-dot">&#9670;</span>
+        <span>LOCAL 2-PLAYER WI-FI</span><span class="tk-dot">&#9670;</span>
+        <span>APPLE NOTARIZED FOR MAC</span><span class="tk-dot">&#9670;</span>
+        <span>512-COLOR PALETTE</span><span class="tk-dot">&#9670;</span>
+      </div>
+    </div>
+
+    <!-- Official Launch Trailer Theater -->
+    <section class="section trailer-section" id="trailer">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow">// OFFICIAL GAMEPLAY TRAILER</div>
+          <h2 class="chrome-heading">WATCH IT IN ACTION</h2>
+          <p class="section-sub">
+            Pure retro 3D speed, drifting, cyber power-ups, and 40+ worlds — captured straight from the game.
+          </p>
+        </div>
+
+        <div class="trailer-theater reveal">
+          <div class="trailer-bezel">
+            <div class="trailer-stage" id="trailerStage">
+              <iframe
+                id="inlineTrailerIframe"
+                src="https://www.youtube.com/embed/-wOgTOdcp4Q?rel=0"
+                title="Grand Tour 2099 Official Trailer"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+            </div>
+          </div>
+
+          <div class="trailer-bar">
+            <span class="trailer-meta">GRAND TOUR 2099 &bull; OFFICIAL TRAILER</span>
+            <a href="https://youtu.be/-wOgTOdcp4Q" target="_blank" rel="noopener noreferrer" class="trailer-yt-link" id="trailerYtLink">
+              Watch on YouTube &#8599;
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4-Card Key Feature Showcase (Using Trailer Art Cards) -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow">// PURE ARCADE ADRENALINE</div>
+          <h2 class="chrome-heading">BUILT FOR SPEED. DRAWN IN CODE.</h2>
+          <p class="section-sub">
+            Zero bloated asset packs. Pure responsive drifting, tactile car physics, and relentless retro-futuristic variety.
+          </p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card reveal">
+            <button class="card-media-btn" data-lightbox="assets/card-01-worlds.jpg" data-caption="40 Worlds to Conquer — Neon Cities, Sakura Roads, Hyper Loops & More">
+              <img src="assets/card-01-worlds.jpg" alt="40 Worlds to Conquer — Neon Cities, Sakura Roads, Hyper Loops and More" loading="lazy" />
+              <span class="zoom-badge">Expand</span>
+            </button>
+            <div class="feature-body">
+              <div class="feature-tag">01 // EXPLORE</div>
+              <h3>40+ Gorgeous Worlds to Conquer</h3>
+              <p>
+                Blast across elevated neon skylines, Japanese sakura shrines, antigravity corkscrew Hyper Loops,
+                sunny coastal highways, alien bases, pyramids, lava volcanoes, and more — each with 3 distinct track layouts.
+              </p>
+            </div>
+          </article>
+
+          <article class="feature-card reveal">
+            <button class="card-media-btn" data-lightbox="assets/card-02-rides.jpg" data-caption="Win Races. Unlock New Rides — Supercars, Formula, Hover Cars">
+              <img src="assets/card-02-rides.jpg" alt="Win Races. Unlock New Rides — Supercars, Formula, Hover Cars" loading="lazy" />
+              <span class="zoom-badge">Expand</span>
+            </button>
+            <div class="feature-body">
+              <div class="feature-tag">02 // GARAGE</div>
+              <h3>Win Races. Unlock New Rides.</h3>
+              <p>
+                Climb through Career mode across <strong>ROOKIE</strong>, <strong>PRO</strong>, and <strong>LEGEND</strong> tiers.
+                Unlock an entire garage of distinct rides — from the Classic GT and V8 Muscle to Formula Zero and thruster-driven Hover Cars — with custom two-tone paint and decals.
+              </p>
+            </div>
+          </article>
+
+          <article class="feature-card reveal">
+            <button class="card-media-btn" data-lightbox="assets/card-03-powerups.jpg" data-caption="Unleash Cyber Power-Ups — Nitro, Shield, EMP, Mines">
+              <img src="assets/card-03-powerups.jpg" alt="Unleash Cyber Power-Ups — Nitro, Shield, EMP, Mines" loading="lazy" />
+              <span class="zoom-badge">Expand</span>
+            </button>
+            <div class="feature-body">
+              <div class="feature-tag">03 // COMBAT</div>
+              <h3>Unleash Cyber Power-Ups</h3>
+              <p>
+                Turn the tide on the final lap. Fire <strong>NITRO</strong> afterburners, wrap your chassis in a ramming <strong>SHIELD</strong>,
+                shock rivals ahead with a 110m <strong>EMP</strong> blast, or drop proximity <strong>MINES</strong> on the racing line.
+              </p>
+            </div>
+          </article>
+
+          <article class="feature-card reveal">
+            <button class="card-media-btn" data-lightbox="assets/card-04-local2p.jpg" data-caption="Local 2-Player Versus — Head-to-Head on Local Wi-Fi">
+              <img src="assets/card-04-local2p.jpg" alt="Local 2-Player Versus — Head-to-Head on Local Wi-Fi" loading="lazy" />
+              <span class="zoom-badge">Expand</span>
+            </button>
+            <div class="feature-body">
+              <div class="feature-tag">04 // MULTIPLAYER</div>
+              <h3>Local 2-Player Wi-Fi Versus</h3>
+              <p>
+                Challenge a friend head-to-head on the same Wi-Fi network — 2 human racers battling alongside 4 fierce AI rivals.
+                No accounts, no cloud lobbies, no latency headaches. Just instant LAN arcade rivalry.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Authentic Gameplay Screenshot Showcase -->
+    <section class="section section-alt" id="screenshots">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow">// REAL IN-GAME CAPTURE</div>
+          <h2 class="chrome-heading">PURE RETRO 3D GAMEPLAY</h2>
+          <p class="section-sub">
+            Unaltered screenshots straight from the engine — crisp low-poly 3D geometry, vibrant 512-color palette snapping, and classic arcade HUD telemetry.
+          </p>
+        </div>
+
+        <div class="arcade-showcase reveal">
+          <div class="arcade-tabs" role="tablist" aria-label="Gameplay World Screenshots">
+            <button class="arcade-tab active" role="tab" aria-selected="true" data-shot="0">01 &bull; Neon District</button>
+            <button class="arcade-tab" role="tab" aria-selected="false" data-shot="1">02 &bull; Sunny Coast</button>
+            <button class="arcade-tab" role="tab" aria-selected="false" data-shot="2">03 &bull; Alien Base</button>
+            <button class="arcade-tab" role="tab" aria-selected="false" data-shot="3">04 &bull; Fun Fair</button>
+            <button class="arcade-tab" role="tab" aria-selected="false" data-shot="4">05 &bull; Desert Highway</button>
+          </div>
+
+          <div class="arcade-monitor">
+            <div class="monitor-bezel">
+              <button class="monitor-nav prev" id="shotPrev" aria-label="Previous Screenshot">&#10094;</button>
+              <button class="monitor-screen-btn" id="shotLightboxBtn" aria-label="Zoom Gameplay Screenshot">
+                <img id="activeShotImg" src="assets/shot-01-neon.jpg" alt="Neon District in-game screenshot" class="pixel-shot" />
+                <span class="zoom-badge">Click to Zoom</span>
+              </button>
+              <button class="monitor-nav next" id="shotNext" aria-label="Next Screenshot">&#10095;</button>
+            </div>
+
+            <div class="monitor-meta">
+              <div>
+                <span class="meta-code" id="shotWorldCode">WORLD 01 // NEON DISTRICT</span>
+                <p class="meta-desc" id="shotWorldDesc">Elevated night megacity highways above the smog — nail boost pads, chain drift sparks, and outrun rivals under neon skyscrapers.</p>
+              </div>
+              <div class="meta-counter" id="shotCounter">1 / 5</div>
+            </div>
+          </div>
+
+          <div class="thumb-strip" id="thumbStrip">
+            <button class="thumb active" data-shot="0"><img src="assets/shot-01-neon.jpg" alt="Neon District thumbnail" /></button>
+            <button class="thumb" data-shot="1"><img src="assets/shot-02-coast.jpg" alt="Sunny Coast thumbnail" /></button>
+            <button class="thumb" data-shot="2"><img src="assets/shot-03-alien.jpg" alt="Alien Base thumbnail" /></button>
+            <button class="thumb" data-shot="3"><img src="assets/shot-04-fair.jpg" alt="Fun Fair thumbnail" /></button>
+            <button class="thumb" data-shot="4"><img src="assets/shot-05-desert.jpg" alt="Desert Highway thumbnail" /></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Code-Drawn Engineering Stats Strip -->
+    <section class="section stats-section">
+      <div class="container">
+        <div class="stats-panel reveal">
+          <div class="stats-header">
+            <div class="eyebrow">// ZERO BLOAT ENGINEERING</div>
+            <h2>ALL CODE-DRAWN. UNDER&nbsp;100&nbsp;MB.</h2>
+            <p>
+              Built in Unity 6 with procedural meshes, custom palette shaders, and bespoke pixel textures — proving you don't need a 40 GB download to pack 40+ unforgettable worlds.
+            </p>
+          </div>
+          <div class="stats-grid">
+            <div class="stat-box">
+              <div class="stat-num">&lt;100<span class="stat-unit">MB</span></div>
+              <div class="stat-label">Total Game Size</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num">40<span class="stat-unit">+</span></div>
+              <div class="stat-label">Distinct Worlds</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num">512</div>
+              <div class="stat-label">Retro Color Palette</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-num">2P</div>
+              <div class="stat-label">Local Wi-Fi Versus</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download Demo & Full Release Hub -->
+    <section class="section download-section" id="download">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="eyebrow">// PLAY RIGHT NOW</div>
+          <h2 class="chrome-heading">TRY THE FREE DEMO OR GET THE FULL GAME</h2>
+          <p class="section-sub">
+            Test-drive the notarized Mac or Windows demo today, or grab the full game on itch.io for both macOS &amp; Windows.
+          </p>
+        </div>
+
+        <div class="download-grid">
+          <!-- macOS Demo -->
+          <article class="dl-card reveal" id="macDemoCard">
+            <div class="dl-top">
+              <span class="dl-badge dl-badge-green">&#10003; APPLE NOTARIZED</span>
+              <span class="dl-size">&lt; 100 MB</span>
+            </div>
+            <div class="dl-os-row">
+              <svg viewBox="0 0 24 24" class="dl-os-icon" fill="currentColor">
+                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.67-.81 1.12-1.94 1-3.07-.96.04-2.13.64-2.82 1.45-.61.71-1.15 1.86-1.01 2.96 1.08.08 2.16-.53 2.83-1.34z" />
+              </svg>
+              <h3>macOS Free Demo</h3>
+            </div>
+            <p class="dl-desc">
+              Signed &amp; notarized with an Apple Developer ID — opens cleanly with <strong>zero macOS Gatekeeper warnings</strong>.
+            </p>
+            <ul class="dl-specs">
+              <li>macOS 12+ (Apple Silicon &amp; Intel)</li>
+              <li>Keyboard &amp; Gamepad supported</li>
+              <li>Instant download via GitHub Releases</li>
+            </ul>
+            <a href="#" class="btn btn-primary btn-block" data-link="macDemo">Download Mac Demo</a>
+          </article>
+
+          <!-- Windows Demo -->
+          <article class="dl-card reveal" id="winDemoCard">
+            <div class="dl-top">
+              <span class="dl-badge dl-badge-cyan">WINDOWS 64-BIT</span>
+              <span class="dl-size">&lt; 100 MB</span>
+            </div>
+            <div class="dl-os-row">
+              <svg viewBox="0 0 24 24" class="dl-os-icon" fill="currentColor">
+                <path d="M3 5.55L10.5 4.5v7.05H3V5.55zm0 12.9l7.5 1.05v-7.05H3v6zm8.5 1.2L21 21v-8.55h-9.5v7.2zm0-15.3v7.2H21V3l-9.5 1.35z" />
+              </svg>
+              <h3>Windows Free Demo</h3>
+            </div>
+            <p class="dl-desc">
+              Portable standalone build — unzip and race immediately. Zero launcher, zero DRM, ultra-light footprint.
+            </p>
+            <ul class="dl-specs">
+              <li>Windows 10 / 11 (64-bit)</li>
+              <li>Keyboard &amp; Xbox / PlayStation Controller</li>
+              <li>Instant download via GitHub Releases</li>
+            </ul>
+            <a href="#" class="btn btn-cyan btn-block" data-link="winDemo">Download Windows Demo</a>
+          </article>
+
+          <!-- Full Game Launch Card -->
+          <article class="dl-card dl-card-featured reveal">
+            <div class="dl-top">
+              <span class="dl-badge dl-badge-gold">FULL GAME &bull; MAC &amp; WIN</span>
+              <img src="assets/app-icon.png" alt="GT99 Icon" class="dl-mini-icon" />
+            </div>
+            <h3>Full Game — Grand Tour 2099</h3>
+            <p class="dl-desc">
+              Unlock all <strong>40+ worlds</strong>, the full vehicle garage, custom paint &amp; decals, cyber power-ups, and Local 2-Player Wi-Fi.
+            </p>
+            <ul class="dl-specs">
+              <li>Includes both macOS (Notarized) &amp; Windows</li>
+              <li>DRM-free direct download on itch.io</li>
+              <li>One compact &lt;100 MB download</li>
+            </ul>
+            <div class="dl-featured-actions">
+              <a href="https://hashbrownstudiosonline.itch.io/grand-tour-2099" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-block" data-link="itchStore">Buy on itch.io</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/app-icon.png" alt="GT99 App Icon" class="footer-icon" />
+        <div>
+          <div class="footer-title">GRAND TOUR 2099</div>
+          <div class="footer-copy">Hashbrown Studios Online &bull; Code-drawn retro 3D arcade racing</div>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="#trailer">Trailer</a>
+        <a href="#features">Features</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#download">Free Demo</a>
+        <a href="https://hashbrownstudiosonline.itch.io/grand-tour-2099" target="_blank" rel="noopener noreferrer" data-link="itchStore">itch.io</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Fullscreen Image Lightbox -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close Preview">&times;</button>
+    <div class="lightbox-inner">
+      <img id="lightboxImg" src="" alt="" />
+      <p id="lightboxCaption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- Cinema Video Modal -->
+  <div class="lightbox video-modal" id="videoModal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Official Trailer">
+    <button class="lightbox-close" id="videoModalClose" aria-label="Close Trailer">&times;</button>
+    <div class="video-modal-inner">
+      <div class="video-modal-frame">
+        <iframe
+          id="videoModalIframe"
+          src=""
+          title="Grand Tour 2099 Official Trailer"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast for unconfigured links -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
